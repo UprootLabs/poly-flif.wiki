@@ -1,4 +1,6 @@
 ## Showcase of web-pages using PolyFLIF
+(Feel free to add more links)
+
 * [Compressing Celluar Automata](http://cloudinary.com/blog/compressing_cellular_automata)
 
   (The cellular automata images in this blog post are rendered using PolyFLIF)
