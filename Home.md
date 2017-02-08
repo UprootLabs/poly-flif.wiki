@@ -1,6 +1,10 @@
-Welcome to the poly-flif wiki!
+## Showcase of web-pages using PolyFLIF
+* [Compressing Celluar Automata](http://cloudinary.com/blog/compressing_cellular_automata)
+
+  (The cellular automata images in this blog post are rendered using PolyFLIF)
 
 ## Image sources
+Used in the demo or potential for future use:
 
 http://r0k.us/graphics/kodak/
 
